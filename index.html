@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerador de Currículos Jovem Pro</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="libs/html2pdf.bundle.min.js"></script>
+  <script src="libs/sweetalert2.all.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🌟 Gerador de Currículos Jovem Pro</h1>
+    <p>Monte seu currículo e prepare-se para o sucesso!</p>
+  </header>
+
+  <main>
+    <section id="form-section">
+      <h2>📝 Dados Pessoais</h2>
+      <form id="cvForm">
+        <label>Nome Completo</label>
+        <input type="text" id="nome" required>
+
+        <label>Email</label>
+        <input type="email" id="email" required>
+
+        <label>Telefone</label>
+        <input type="tel" id="telefone">
+
+        <label>Objetivo</label>
+        <input type="text" id="objetivo">
+
+        <label>Formação</label>
+        <textarea id="formacao"></textarea>
+
+        <label>Experiências</label>
+        <textarea id="experiencias"></textarea>
+
+        <label>Habilidades</label>
+        <textarea id="habilidades"></textarea>
+
+        <button type="button" id="gerarBtn">Gerar Currículo</button>
+      </form>
+    </section>
+
+    <section id="resultado" style="display:none;">
+      <div id="cvPreview"></div>
+      <button id="downloadBtn">📄 Baixar em PDF</button>
+    </section>
+
+    <section id="dicas">
+      <h2>💬 Dicas de Entrevista</h2>
+      <ul>
+        <li>Pesquise sobre a empresa antes da entrevista.</li>
+        <li>Vista-se de forma adequada e confiante.</li>
+        <li>Fale com clareza e mantenha contato visual.</li>
+        <li>Tenha perguntas preparadas para o recrutador.</li>
+      </ul>
+    </section>
+
+    <section id="quiz">
+      <h2>🎯 Quiz: Está pronto para a entrevista?</h2>
+      <div id="quiz-container">
+        <p>Pergunta: O que é importante levar para uma entrevista?</p>
+        <button class="quiz-btn" data-correct="true">Documento e currículo</button>
+        <button class="quiz-btn">Presente para o recrutador</button>
+        <button class="quiz-btn">Celular no modo alto-falante</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Desenvolvido por <strong>Aluno(a) Senac 💼</strong></p>
+  </footer>
+
+  <audio id="clickSound" src="libs/sounds/click.mp3"></audio>
+  <audio id="successSound" src="libs/sounds/success.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
